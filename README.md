@@ -1,16 +1,21 @@
-## Hi there 👋
+Business: Morrow Ni LLP
 
-<!--
-**AngusNi/AngusNi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Address: 147 W 25th St, 12th Floor, New York, NY 10001, United States
 
-Here are some ideas to get you started:
+Phone: +1 (773) 543-3223
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Owner / contact: Angus Ni
+
+Email: inquiry@moni.law
+
+Website: https://www.moni.law/
+
+Category: Law Firm (Litigation / Business Litigation Attorney)
+
+Hours: Mon–Fri 9:00 AM–6:00 PM; Sat–Sun closed
+
+LinkedIn: https://www.linkedin.com/company/morrowni
+
+Description: Morrow Ni LLP is a litigation firm that wins complex disputes in investment, securities, and white collar crime matters. The firm offers contingency, blended, and other alternative fee arrangements on every matter to align its incentives with its clients'. It handles cases in every major U.S. jurisdiction and arbitrations in Hong Kong, Singapore, and China, with offices in New York, Los Angeles, and Seattle.
+
+Keywords: complex litigation, securities litigation, investment disputes, white collar defense, international arbitration, contingency fee lawyer, New York litigation firm
